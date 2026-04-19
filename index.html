@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Blocker - Stay Focused</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎯 Focus Blocker</h1>
+            <p class="subtitle">Stay focused, avoid distractions</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Panel: Distracting Sites -->
+            <section class="panel sites-panel">
+                <h2>📱 Distracting Sites</h2>
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="siteInput" 
+                        placeholder="Enter a website (e.g., facebook.com)" 
+                        class="site-input"
+                    >
+                    <button id="addSiteBtn" class="btn btn-add">Add Site</button>
+                </div>
+
+                <div class="sites-list">
+                    <ul id="sitesList">
+                        <!-- Sites will be added here -->
+                    </ul>
+                </div>
+
+                <button id="clearSitesBtn" class="btn btn-secondary btn-block">Clear All Sites</button>
+            </section>
+
+            <!-- Right Panel: Focus Session -->
+            <section class="panel focus-panel">
+                <h2>⏱️ Focus Session</h2>
+                
+                <div class="timer-setup">
+                    <label for="focusTime">Focus Time (minutes):</label>
+                    <input 
+                        type="number" 
+                        id="focusTime" 
+                        min="1" 
+                        max="180" 
+                        value="25" 
+                        class="time-input"
+                    >
+                </div>
+
+                <div class="timer-display" id="timerDisplay">
+                    <span class="timer-minutes">25</span>
+                    <span class="timer-separator">:</span>
+                    <span class="timer-seconds">00</span>
+                </div>
+
+                <div class="button-group">
+                    <button id="startBtn" class="btn btn-primary">Start Focus</button>
+                    <button id="pauseBtn" class="btn btn-secondary" disabled>Pause</button>
+                    <button id="resetBtn" class="btn btn-secondary">Reset</button>
+                </div>
+
+                <div class="status" id="sessionStatus">Ready to focus 💪</div>
+            </section>
+        </main>
+
+        <!-- Motivational Quotes Section -->
+        <section class="quotes-section">
+            <h2>💡 Daily Motivation</h2>
+            <div class="quote-card" id="quoteCard">
+                <p class="quote-text" id="quoteText">Click the button to get a motivational quote</p>
+                <p class="quote-author" id="quoteAuthor"></p>
+            </div>
+            <button id="newQuoteBtn" class="btn btn-primary btn-block">Get New Quote</button>
+        </section>
+
+        <!-- Session Summary -->
+        <section class="summary-section">
+            <h2>📊 Session Stats</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Focus Sessions</span>
+                    <span class="stat-value" id="sessionCount">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Total Minutes</span>
+                    <span class="stat-value" id="totalMinutes">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Sites Blocked</span>
+                    <span class="stat-value" id="blockedCount">0</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
